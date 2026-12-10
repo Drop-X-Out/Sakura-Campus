@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sakura Campus — learn, bloom and belong.">
+  <meta name="theme-color" content="#a8d7ff">
+  <title>Join Us | Sakura Campus</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="index.html"><span class="brand-mark">🌸</span><span>Sakura Campus<small>LEARN • BLOOM • BELONG</small></span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html" >Home</a>
+      <a href="events.html" >Events</a>
+      <a href="courses.html" >Courses</a>
+      <a href="gallery.html" >Gallery</a>
+      <a href="register.html" active>Join Us</a>
+      <a href="about.html" >About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero"><div class="container"><span class="eyebrow">💌 THERE'S A PLACE FOR YOU</span><h1>Let's make memories together.</h1><p>Fill in this sample form to join the Sakura Campus community.</p></div></section>
+  <section class="section"><div class="container">
+    <form class="form-card" action="#" method="get">
+      <span class="kicker">YOUR CAMPUS STORY STARTS HERE</span><h2 style="margin:8px 0 24px">Student registration 🌷</h2>
+      <div class="form-grid">
+        <div class="field"><label for="fullname">Full name *</label><input id="fullname" name="fullname" type="text" placeholder="e.g. Aanya Sharma" required minlength="3" autofocus></div>
+        <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+        <div class="field"><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" placeholder="10-digit number" pattern="[0-9]{10}" required></div>
+        <div class="field"><label for="birth">Date of birth</label><input id="birth" name="birth" type="date"></div>
+        <div class="field"><label for="course">Choose your interest</label><select id="course" name="course"><option value="">Select one</option><optgroup label="Technology"><option>Web Development</option><option>Python</option></optgroup><optgroup label="Creative"><option>Art & Design</option><option>Photography</option></optgroup></select></div>
+        <div class="field"><label for="campus">Campus location</label><input id="campus" name="campus" list="campus-list" placeholder="Start typing"><datalist id="campus-list"><option value="Main Campus"><option value="North Campus"><option value="City Campus"></datalist></div>
+        <div class="field full"><label>Choose your preferred community</label><div class="choice-row"><label><input type="radio" name="community" value="tech" checked> Tech club</label><label><input type="radio" name="community" value="art"> Art club</label><label><input type="radio" name="community" value="music"> Music club</label></div></div>
+        <div class="field full"><label>What would you like to explore?</label><div class="choice-row"><label><input type="checkbox" name="interest" value="events"> Events</label><label><input type="checkbox" name="interest" value="workshops"> Workshops</label><label><input type="checkbox" name="interest" value="sports"> Sports</label></div></div>
+        <div class="field full"><label for="about-you">Tell us a little about yourself</label><textarea id="about-you" name="about" rows="4" placeholder="I love learning, creating and..."></textarea></div>
+        <div class="field"><label for="fav-color">Your favorite color</label><input id="fav-color" name="color" type="color" value="#f4a9c8"></div>
+        <div class="field"><label for="hours">Weekly learning goal</label><input id="hours" name="hours" type="number" min="1" max="40" step="1" value="5"></div>
+        <div class="field full"><label for="profile">Upload a profile picture</label><input id="profile" name="profile" type="file" accept="image/*"><span class="form-hint">Demo only — this static project does not upload files to a server.</span></div>
+        <div class="field full"><label><input type="checkbox" required name="agree" style="width:auto"> I agree to the community guidelines.</label></div>
+        <div class="field full"><button class="btn btn-primary" type="submit">Send my application ♡</button><span class="form-hint">This is a front-end demonstration. The GET form submits to this page; no data is stored.</span></div>
+      </div>
+    </form>
+  </div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><h3>🌸 Sakura Campus</h3><p>A little place to learn new things, meet kind people, and make memories that bloom forever.</p></div>
+      <div><h3>Explore</h3><p><a href="events.html">Campus events</a><br><a href="courses.html">Courses</a><br><a href="gallery.html">Photo gallery</a></p></div>
+      <div><h3>Say hello</h3><p>hello@sakuracampus.example<br>Monday – Friday · 9 AM – 5 PM<br>Made with ♡ and a little sunshine.</p></div>
+    </div>
+    <div class="footer-bottom">© 2026 Sakura Campus · A student project made with HTML & CSS only.</div>
+  </div>
+</footer>
+</body>
+</html>
